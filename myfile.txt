@@ -1,2 +1,3 @@
 bye Git
 new line
+Stash test
